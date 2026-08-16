@@ -1,0 +1,25 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node modules and build output (if added in the future)
+node_modules/
+dist/
+build/
+.npm/
+
+# Environment and log files
+.env
+.env.local
+.env.*.local
+*.log
